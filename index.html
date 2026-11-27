@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aditya Kumar | Freelance Web Developer</title>
+    <meta name="description" content="Aditya Kumar builds responsive business websites, landing pages and custom web experiences. Let's discuss your next project.">
+    <meta name="theme-color" content="#0a0a0f">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aditya Kumar | Freelance Web Developer</title>
+    <meta name="description" content="Aditya Kumar builds responsive business websites, landing pages and custom web experiences. Let's discuss your next project.">
+    <meta name="theme-color" content="#0a0a0f">
+
+    <meta name="description" content="Aditya Kumar — Creative Developer, Web Developer and Full Stack Developer.">
+
+    <meta name="author" content="Aditya Kumar">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.jpeg">
+    <link rel="apple-touch-icon" href="logo.jpeg">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#1f1f1f">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Aditya Kumar — Creative Developer">
+    <meta property="og:description" content="Creative Developer building modern websites and digital experiences.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/xampp-logo.png">
+
+    <!-- Mobile / Browser -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Aditya Kumar">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body data-theme="dark">
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-text">Aditya.</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <div class="noise"></div>
+    <div class="grid-bg"></div>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">Aditya.</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#journey">Journey</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <svg class="sun" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="4" />
+                    <path
+                        d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+                </svg>
+                <svg class="moon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-left">
+            <div class="hero-eyebrow">
+                <span class="dot"></span>
+                <span>Available for freelance · 2026</span>
+            </div>
+            <h1 class="hero-title">
+                <div class="word"><span>Creative</span></div>
+                <div class="word"><span><em>Web Developer</em></span></div>
+                <div class="word"><span>& Designer</span></div>
+            </h1>
+            <p class="hero-desc">
+                I build responsive websites and creative digital experiences with clean code, modern UI and smooth
+                animation.
+            </p>
+            <div class="hero-cta">
+                <a href="#work" class="btn btn-primary">
+                    View my work
+                    <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-ghost">Let's talk</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="num">BCA</span><span class="label">Student</span></div>
+                <div class="stat"><span class="num">MERN</span><span class="label">Learning</span></div>
+                <div class="stat"><span class="num">∞</span><span class="label">Building</span></div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="hero-visual" id="heroVisual">
+                <div class="hero-glow"></div>
+                <div class="hero-ring ring-1"></div>
+                <div class="hero-ring ring-2"></div>
+
+                <div class="hero-photo-wrap">
+                    <!-- HERO VIDEO PLACE:
+                         Put your side-angle/cinematic video at:
+                         assets/hero-video.mp4
+                         Optional fallback poster:
+                         assets/hero-poster.jpg -->
+                    <video class="hero-video" src="me.mp4" poster="profile.png" autoplay muted loop playsinline
+                        preload="auto" aria-label="Aditya Kumar coding in his creative developer studio">
+                    </video>
+
+                    <div class="photo-shine"></div>
+                </div>
+
+                <div class="hero-brand">
+                    <img src="profile.png" alt="Aditya Dev logo">
+                </div>
+
+                <div class="photo-label">
+                    <strong>Aditya Kumar</strong>
+                    <span>Creative Developer · Designer</span>
+                </div>
+
+                <span class="hero-orb o1"></span>
+                <span class="hero-orb o2"></span>
+                <span class="hero-orb o3"></span>
+
+                <div class="floating-tag tag-1">
+                    <div class="icon">⚡</div>Web Development
+                </div>
+                <div class="floating-tag tag-2">
+                    <div class="icon">🎨</div>UI / UX
+                </div>
+                <div class="floating-tag tag-3">
+                    <div class="icon">🚀</div>Creative Coding
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <div class="marquee-item"><span class="dot"></span>Frontend Development</div>
+            <div class="marquee-item"><span class="dot"></span>Web Animations</div>
+            <div class="marquee-item"><span class="dot"></span>3D Experiences</div>
+            <div class="marquee-item"><span class="dot"></span>UI Engineering</div>
+            <div class="marquee-item"><span class="dot"></span>Creative Coding</div>
+            <div class="marquee-item"><span class="dot"></span>Performance</div>
+            <!-- duplicate for loop -->
+            <div class="marquee-item"><span class="dot"></span>Frontend Development</div>
+            <div class="marquee-item"><span class="dot"></span>Web Animations</div>
+            <div class="marquee-item"><span class="dot"></span>3D Experiences</div>
+            <div class="marquee-item"><span class="dot"></span>UI Engineering</div>
+            <div class="marquee-item"><span class="dot"></span>Creative Coding</div>
+            <div class="marquee-item"><span class="dot"></span>Performance</div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+        <div class="section-wrap">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="profile.png" alt="Aditya Kumar">
+                </div>
+                <div class="about-text reveal">
+                    <span class="section-tag">About me</span>
+                    <h2>I build <em>experiences</em>, not just websites.</h2>
+                    <div class="mini-line"></div>
+                    <p>Hey! I'm Aditya, a developer who enjoys blending clean frontend engineering, visual design and
+                        motion to create websites that feel alive.</p>
+                    <p>I work across frontend and backend technologies and enjoy turning real-world ideas into polished
+                        digital products.</p>
+                    <ul class="about-list">
+                        <li>Frontend Development</li>
+                        <li>Responsive Websites</li>
+                        <li>UI / UX Implementation</li>
+                        <li>Web Animations</li>
+                        <li>Full-Stack Projects</li>
+                        <li>Creative Development</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mega-stats reveal">
+                <div class="mega-stat">
+                    <div class="value">∞</div>
+                    <div class="name">Curiosity</div>
+                    <p>Always learning and experimenting.</p>
+                </div>
+                <div class="mega-stat">
+                    <div class="value">01</div>
+                    <div class="name">Mindset</div>
+                    <p>Design + code + creativity.</p>
+                </div>
+                <div class="mega-stat">
+                    <div class="value">24/7</div>
+                    <div class="name">Ideas</div>
+                    <p>From rough concepts to interfaces.</p>
+                </div>
+                <div class="mega-stat">
+                    <div class="value">100%</div>
+                    <div class="name">Focus</div>
+                    <p>Details matter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+        <div style="max-width: 1400px; margin: 0 auto;">
+            <span class="section-tag reveal">What I work with</span>
+            <h2 class="reveal">My <em>toolkit</em>.</h2>
+
+            <div class="skills-container">
+                <div class="skill-card reveal">
+                    <div class="skill-icon">FE</div>
+                    <h3>Frontend</h3>
+                    <p>HTML, CSS and JavaScript for responsive, interactive websites.</p>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-fill="85"></div>
+                    </div>
+                    <div class="skill-meta"><span>Working with</span><span>HTML · CSS · JS</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>DOM, events, arrays, objects, APIs, async code and modern JavaScript.</p>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-fill="75"></div>
+                    </div>
+                    <div class="skill-meta"><span>Current level</span><span>75%</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">RE</div>
+                    <h3>React</h3>
+                    <p>Components, props, state, routing, API integration and reusable UI.</p>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-fill="70"></div>
+                    </div>
+                    <div class="skill-meta"><span>Learning</span><span>70%</span></div>
+                </div>
+
+                
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">DB</div>
+                    <h3>Databases</h3>
+                    <p>SQL, MySQL and database-driven web applications.</p>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-fill="75"></div>
+                    </div>
+                    <div class="skill-meta"><span>Working with</span><span>SQL · MySQL</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">UI</div>
+                    <h3>UI & Motion</h3>
+                    <p>Responsive layouts, CSS animation, GSAP-style motion and creative interfaces.</p>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-fill="78"></div>
+                    </div>
+                    <div class="skill-meta"><span>Focus</span><span>UI · Motion</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services-section">
+        <div class="section-wrap">
+            <div class="section-heading reveal">
+                <span class="section-tag">What I do</span>
+                <h2>Built for <em>impact</em>.</h2>
+                <p>From visual interfaces to functional products, I combine development and design to create experiences
+                    that are fast, responsive and memorable.</p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card reveal"><span class="service-no">01</span>
+                    <div class="service-icon">◈</div>
+                    <h3>Web Development</h3>
+                    <p>Modern responsive websites with clean structure, smooth interactions and strong performance.</p>
+                </article>
+                <article class="service-card reveal"><span class="service-no">02</span>
+                    <div class="service-icon">✦</div>
+                    <h3>Creative UI / UX</h3>
+                    <p>Interfaces with visual hierarchy, thoughtful spacing, motion and a distinctive identity.</p>
+                </article>
+                <article class="service-card reveal"><span class="service-no">03</span>
+                    <div class="service-icon">◉</div>
+                    <h3>3D & Motion</h3>
+                    <p>GSAP, CSS 3D and Three.js inspired interactions that make digital products feel alive.</p>
+                </article>
+                <article class="service-card reveal"><span class="service-no">04</span>
+                    <div class="service-icon">⌘</div>
+                    <h3>Full-Stack Projects</h3>
+                    <p>Frontend connected to APIs, databases, authentication and practical backend workflows.</p>
+                </article>
+                <article class="service-card reveal"><span class="service-no">05</span>
+                    <div class="service-icon">↗</div>
+                    <h3>E-Commerce</h3>
+                    <p>Product experiences, carts, checkout flows, admin dashboards and order management.</p>
+                </article>
+                <article class="service-card reveal"><span class="service-no">06</span>
+                    <div class="service-icon">∞</div>
+                    <h3>Optimization</h3>
+                    <p>Responsive layouts, lightweight assets, smooth interactions and maintainable code.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+        <div style="max-width: 1400px; margin: 0 auto;">
+            <div class="projects-header">
+                <div class="reveal">
+                    <span class="section-tag">Selected work</span>
+                    <h2>Recent <em>projects</em>.</h2>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card tall reveal">
+                    <div class="project-visual pv-1">
+                        <div class="project-pattern"><img src="swarnim.png" alt="">
+                        </div>
+                        <div class="project-emoji"></div>
+                        <div class="project-year">PROJECT</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-cat">Business Platform</div>
+                        <h3>SWARNIM GROUPS</h3>
+                        <p>Business website and portal experience with practical admin and employee workflows.</p>
+                        <div class="project-tags"><span>MySQL</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-visual pv-2">
+                        <div class="project-pattern"><img src="puja.png" alt=""></div>
+                        <div class="project-emoji"></div>
+                        <div class="project-year">PROJECT</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-cat">E-Commerce</div>
+                        <h3>Puja Store</h3>
+                        <p>Product browsing, cart, checkout and admin-focused e-commerce experience.</p>
+                        <div class="project-tags"><span>MySQL</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-visual pv-3">
+                        <div class="project-pattern"><img src="msc.png" alt=""></div>
+                        <div class="project-emoji"></div>
+                        <div class="project-year">PROJECT</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-cat">Creative Business</div>
+                        <h3>MSC — Multimedia Solutions Cafe</h3>
+                        <p>Creative service website concept for photography, video editing and computer services.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+
+                <div class="project-card tall reveal">
+                    <div class="project-visual pv-4">
+                        <div class="project-pattern"><img src="portfolie.png" alt=""></div>
+                        <div class="project-emoji"></div>
+                        <div class="project-year">PROJECT</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-cat">Creative Web</div>
+                        <h3>Portfolio Experiments</h3>
+                        <p>Interactive experiments focused on animation, responsive design and creative frontend
+                            development.</p>
+                        <div class="project-tags"><span>CSS</span><span>JavaScript</span><span>Animation</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey">
+        <div class="section-wrap">
+            <div class="section-heading reveal">
+                <span class="section-tag">My journey</span>
+                <h2>Learning, building, <em>evolving</em>.</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-year">01</div>
+                    <div class="timeline-content"><span class="label">Foundation</span>
+                        <h3>Web Development</h3>
+                        <p>Building a strong foundation in HTML, CSS, JavaScript and responsive design.</p>
+                    </div>
+                    <span class="timeline-dot"></span>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-year">02</div>
+                    <div class="timeline-content"><span class="label">Projects</span>
+                        <h3>Real Interfaces</h3>
+                        <p>Moving from tutorials to real websites, dashboards, e-commerce and client-style projects.</p>
+                    </div>
+                    <span class="timeline-dot"></span>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-year">03</div>
+                    <div class="timeline-content"><span class="label">Full Stack</span>
+                        <h3>Frontend → Backend</h3>
+                        <p>Working with APIs, Node.js, databases, authentication and deployment workflows.</p>
+                    </div>
+                    <span class="timeline-dot"></span>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-year">04</div>
+                    <div class="timeline-content"><span class="label">Now</span>
+                        <h3>Creative Development</h3>
+                        <p>Combining engineering with animation, 3D, visual storytelling and premium interactions.</p>
+                    </div>
+                    <span class="timeline-dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURRENTLY LEARNING -->
+    <section id="learning">
+        <div class="section-wrap">
+            <div class="section-heading reveal">
+                <span class="section-tag">Currently learning</span>
+                <h2>Always <em>leveling up</em>.</h2>
+            </div>
+            <div class="learning-grid">
+                <div class="learning-main reveal">
+                    <h3>My current focus</h3>
+                    <div class="progress-row">
+                        <div class="progress-top"><span>JavaScript</span><b>90%</b></div>
+                        <div class="progress"><span style="--w:90%"></span></div>
+                    </div>
+                    <div class="progress-row">
+                        <div class="progress-top"><span>React</span><b>80%</b></div>
+                        <div class="progress"><span style="--w:80%"></span></div>
+                    </div>
+                    <div class="progress-row">
+                        <div class="progress-top"><span>Node.js / Express</span><b>70%</b></div>
+                        <div class="progress"><span style="--w:70%"></span></div>
+                    </div>
+                    <div class="progress-row">
+                        <div class="progress-top"><span>MongoDB</span><b>65%</b></div>
+                        <div class="progress"><span style="--w:65%"></span></div>
+                    </div>
+                    <div class="progress-row">
+                        <div class="progress-top"><span>Three.js / Web 3D</span><b>55%</b></div>
+                        <div class="progress"><span style="--w:55%"></span></div>
+                    </div>
+                </div>
+                <div class="learning-side reveal">
+                    <div class="focus"><small>01 · Focus</small><strong>MERN Stack</strong></div>
+                    <div class="focus"><small>02 · Explore</small><strong>Three.js + GSAP</strong></div>
+                    <div class="focus"><small>03 · Improve</small><strong>System Design</strong></div>
+                    <div class="focus"><small>04 · Build</small><strong>Production Projects</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CREATIVE PLAYGROUND -->
+    <section id="playground" class="playground-section">
+        <div class="section-wrap">
+            <div class="section-heading reveal">
+                <span class="section-tag">Creative playground</span>
+                <h2>Where I <em>experiment</em>.</h2>
+                <p>Small experiments, animations and visual ideas that keep the creative side of development alive.</p>
+            </div>
+            <div class="playground-grid">
+                <div class="play-card large reveal">
+                    <h3>Interactive 3D</h3>
+                    <p>Mouse-reactive objects, depth, lighting and motion.</p>
+                    <div class="orbit-demo">
+                        <div class="orbit-core">3D</div>
+                    </div>
+                </div>
+                <div style="display:grid;gap:22px;">
+                    <div class="play-card reveal">
+                        <h3>Motion Lab</h3>
+                        <p>GSAP timelines, reveals and micro-interactions.</p>
+                        <div class="blob"></div>
+                    </div>
+                    <div class="play-card reveal">
+                        <h3>Creative Code</h3>
+                        <p>Generative visuals, CSS experiments and experimental UI.</p>
+                        <div class="mini-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS / SOCIAL PROOF -->
+    <section id="testimonials">
+        <div class="section-wrap">
+            <div class="section-heading reveal">
+                <span class="section-tag">Working style</span>
+                <h2>How I <em>build</em>.</h2>
+            </div>
+            <div class="testimonials">
+                <article class="quote-card reveal">
+                    <div class="quote">Understand the requirement first, then plan the structure and user flow.</div>
+                    <div class="person">
+                        <div class="person-avatar">01</div>
+                        <div>Discover<small>Requirement & goals</small></div>
+                    </div>
+                </article>
+                <article class="quote-card reveal">
+                    <div class="quote">Build the interface with responsive layouts, reusable components and clean
+                        interactions.</div>
+                    <div class="person">
+                        <div class="person-avatar">02</div>
+                        <div>Build<small>Design & development</small></div>
+                    </div>
+                </article>
+                <article class="quote-card reveal">
+                    <div class="quote">Test on different screens, refine the details and prepare the project for
+                        deployment.</div>
+                    <div class="person">
+                        <div class="person-avatar">03</div>
+                        <div>Refine<small>Testing & deployment</small></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+        <div class="final-cta-inner reveal">
+            <span class="availability"><i></i> Available for selected projects</span>
+            <h2>Let's make<br><em>something</em>.</h2>
+            <a href="#contact" class="btn btn-primary">Start a conversation <span>↗</span></a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <div class="contact-grid">
+            <div class="contact-copy reveal">
+                <span class="section-tag">Get in touch</span>
+                <h2>Let's create <em>something</em> amazing.</h2>
+                <p>Have a website, product or creative idea? Tell me what you're building and let's turn the idea into
+                    something people remember.</p>
+                <div class="mini-line"></div>
+                <a href="mailto:adikumar3135@gmail.com" class="contact-email">adikumar3135@gmail.com</a>
+                <div class="socials" style="justify-content:flex-start;margin-top:30px;">
+                    <a href="https://github.com/Adikumar3135" class="social-link" target="_blank"
+                        rel="noopener">GitHub</a>
+                    <a href="www.linkedin.com/in/aditya-kumar-0303b9331" class="social-link" target="_blank"
+                        rel="noopener">LinkedIn</a>
+                    <a href="https://www.instagram.com/adi_kushwah_a?utm_source=qr&stkn=cmUyczRkdDFrZGJ0"
+                        class="social-link" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/share/1GmPfJPm87/" class="social-link" target="_blank"
+                        rel="noopener">FaceBook</a>
+                    <a href="https://wa.me/918252074506?text=Hello%20Aditya%2C%20I%20want%20to%20discuss%20a%20project."
+                        class="social-link" target="_blank" rel="noopener">Whatsapp</a>
+                    <a href="mailto:adikumar3135@gmail.com" class="social-link" target="_blank" rel="noopener">Email</a>
+                </div>
+            </div>
+            <form class="contact-form reveal" id="contactForm" novalidate>
+                <div class="form-row">
+                    <div class="field"><label>Name</label><input required type="text" name="name"
+                            placeholder="Your name" maxlength="100"></div>
+                    <div class="field"><label>Email</label><input required type="email" name="email"
+                            placeholder="you@example.com" maxlength="190">
+                    </div>
+                </div>
+                <div class="field"><label>Project type</label><select name="project_type">
+                        <option>Website</option>
+                        <option>Web App</option>
+                        <option>E-Commerce</option>
+                        <option>UI / UX</option>
+                        <option>3D / Creative</option>
+                        <option>Other</option>
+                    </select></div>
+                <div class="field"><label>Message</label><textarea required name="message" maxlength="5000"
+                        placeholder="Tell me about your project..."></textarea>
+                    <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off"
+                        aria-hidden="true">
+                </div>
+                <button class="btn btn-primary" type="submit">Send message <span>↗</span></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- TECH MARQUEE -->
+    <div class="tech-marquee">
+        <div class="tech-track">
+            <span class="tech-pill"><b>01</b>HTML</span><span class="tech-pill"><b>02</b>CSS</span><span
+                class="tech-pill"><b>03</b>JavaScript</span>
+            <span class="tech-pill"><b>04</b>React</span><span class="tech-pill"><b>05</b>Node.js</span><span
+                class="tech-pill"><b>06</b>Express</span>
+            <span class="tech-pill"><b>07</b>MongoDB</span><span
+                class="tech-pill"><b>09</b>MySQL</span>
+            <span class="tech-pill"><b>10</b>GSAP</span><span class="tech-pill"><b>11</b>Three.js</span>
+            <span class="tech-pill"><b>01</b>HTML</span><span class="tech-pill"><b>02</b>CSS</span><span
+                class="tech-pill"><b>03</b>JavaScript</span>
+            <span class="tech-pill"><b>04</b>React</span><span class="tech-pill"><b>05</b>Node.js</span><span
+                class="tech-pill"><b>06</b>Express</span>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div>© 2026 Aditya Kumar. All rights reserved.</div>
+        <div>Designed & built with <span class="heart">♥</span></div>
+    </footer>
+
+    <script src="assets/js/script.js" defer></script>
+
+</body>
+
+</html>
